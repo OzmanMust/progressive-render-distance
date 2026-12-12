@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "progressive_render_distance",
+  "version": "1.0.0",
+  "name": "Progressive Render Distance",
+  "description": "Gain 1 chunk of render distance for every block you break.",
+  "authors": ["OpenAI"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.progressiverenderdistance.ProgressiveRenderDistanceClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
