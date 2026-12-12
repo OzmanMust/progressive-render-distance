@@ -1,20 +1,22 @@
+
 {
   "schemaVersion": 1,
-  "id": "progressive_render_distance",
+  "id": "gravity_switch",
   "version": "1.0.0",
-  "name": "Progressive Render Distance",
-  "description": "Gain 1 chunk of render distance for every block you break.",
+  "name": "Gravity Switch",
+  "description": "Gravity switches every 30 seconds!",
   "authors": ["OpenAI"],
   "environment": "client",
   "entrypoints": {
     "client": [
-      "com.example.progressiverenderdistance.ProgressiveRenderDistanceClient"
+      "com.example.gravityswitch.GravitySwitchClient"
     ]
   },
   "depends": {
     "fabricloader": ">=0.20.1",
     "minecraft": "~26.3",
     "java": ">=25",
-    "fabric-api": "*"
+    "fabric-api": "*",
+    "gravity_changer": "*"
   }
 }
