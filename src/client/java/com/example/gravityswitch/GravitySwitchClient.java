@@ -38,7 +38,6 @@ public class GravitySwitchClient implements ClientModInitializer {
             if (ticksRemaining <= 0) {
                 inverted = !inverted;
                 ticksRemaining = SWITCH_TIME;
-
                 setGravity(client, inverted ? 1 : 0);
             }
         });
@@ -54,7 +53,6 @@ public class GravitySwitchClient implements ClientModInitializer {
                 }
 
                 int seconds = (ticksRemaining + 19) / 20;
-
                 int x = 8;
                 int y = 8;
                 int width = 120;
@@ -62,37 +60,27 @@ public class GravitySwitchClient implements ClientModInitializer {
                 float progress = (float) ticksRemaining / MAX_TIME;
                 int filled = (int) (width * progress);
 
-                graphics.fill(x - 4, y - 4, x + width + 4, y + 38, 0xAA000000);
+                graphics.fill(x - 4, y - 4, x + width + 4, y + 49, 0xAA000000);
 
-                graphics.drawString(
-                    client.font,
-                    "GRAVITY SWITCH",
-                    x,
-                    y,
-                    0xFFFFFFFF,
-                    true
+                graphics.text(
+                    client.font, "GRAVITY SWITCH",
+                    x, y, 0xFFFFFFFF, true
                 );
 
-                graphics.drawString(
+                graphics.text(
                     client.font,
                     "Mode: " + (inverted ? "INVERTED" : "NORMAL"),
-                    x,
-                    y + 12,
-                    inverted ? 0xFFFF5555 : 0xFF55FF55,
-                    true
+                    x, y + 12,
+                    inverted ? 0xFFFF5555 : 0xFF55FF55, true
                 );
 
-                graphics.drawString(
-                    client.font,
-                    "Next switch: " + seconds + "s",
-                    x,
-                    y + 24,
-                    0xFFFFFFFF,
-                    true
+                graphics.text(
+                    client.font, "Next switch: " + seconds + "s",
+                    x, y + 24, 0xFFFFFFFF, true
                 );
 
-                graphics.fill(x, y + 37, x + width, y + 43, 0xFF444444);
-                graphics.fill(x, y + 37, x + filled, y + 43, 0xFF35D05B);
+                graphics.fill(x, y + 38, x + width, y + 45, 0xFF444444);
+                graphics.fill(x, y + 38, x + filled, y + 45, 0xFF35D05B);
             }
         );
     }
